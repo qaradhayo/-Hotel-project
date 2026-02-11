@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now | Luxora Grand</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<link rel="style.css" href="style.css">
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Hotel<span>Guleed</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="booking.html" class="active">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="booking-container">
+        <div class="booking-form-box">
+            <h2>Make a Reservation</h2>
+            <p>Fadlan buuxi foomka hoose si aad u qabsato qol.</p>
+            
+            <form id="hotel-booking-form" onsubmit="handleBooking(event)">
+                <div class="input-group">
+                    <label>Full Name:</label>
+                    <input type="text" placeholder="Magacaaga oo dhan" required>
+                </div>
+                
+                <div class="input-row">
+                    <div class="input-group">
+                        <label>Check-in:</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Check-out:</label>
+                        <input type="date" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Room Type:</label>
+                    <select>
+                        <option>Single Room ($80)</option>
+                        <option>Double Room ($150)</option>
+                        <option>Royal Suite ($300)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Submit Reservation</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <!-- <script src="script.js"></script> -->
+     <script src="script.js"></script>
+</body>
+</html>
